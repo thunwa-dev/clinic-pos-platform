@@ -1,0 +1,19 @@
+# Node
+node_modules/
+.next/
+
+# .NET
+bin/
+obj/
+.vs/
+
+
+# Env
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ai
+.claude
